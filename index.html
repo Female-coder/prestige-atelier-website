@@ -1646,7 +1646,8 @@ document.addEventListener('DOMContentLoaded', () => {
       submitBtn.disabled = true;
       feedback.textContent = "";
 
-      emailjs.sendForm('service_p85jg4e','template_xu0qk5k', this)
+    
+      emailjs.sendForm('service_doxun7s','template_xu0qk5k', this)
         .then(()=>{
           submitBtn.textContent = "Sent — we'll be in touch shortly";
           submitBtn.style.background = "#2d7a4f";
